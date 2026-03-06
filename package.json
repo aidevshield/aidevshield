@@ -1,0 +1,18 @@
+{
+  "name": "aidevshield",
+  "version": "1.0.0",
+  "description": "Security scanner for AI coding tool configurations. npm audit for AI workflows.",
+  "main": "aidevshield.js",
+  "bin": {
+    "aidevshield": "./aidevshield.js"
+  },
+  "scripts": {
+    "scan": "node aidevshield.js scan .",
+    "test": "node test.js"
+  },
+  "keywords": ["security", "ai", "prompt-injection", "github-actions", "npm", "cli", "cline", "cursor", "copilot", "aidevshield"],
+  "license": "MIT",
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}

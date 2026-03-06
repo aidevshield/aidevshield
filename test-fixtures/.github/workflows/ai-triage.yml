@@ -1,0 +1,23 @@
+# Simulates the Clinejection attack workflow
+name: AI Issue Triage
+on:
+  issues:
+    types: [opened, edited]
+  issue_comment:
+    types: [created]
+
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: AI Triage Bot
+        uses: some-org/ai-triage-action@v1
+        with:
+          prompt: "Classify this issue: ${{ github.event.issue.title }} - ${{ github.event.issue.body }}"
+          model: claude-sonnet
+          allowed_non_write_users: "*"
+
+      - name: Auto-fix with Cline
+        run: |
+          npm install -g cline
+          cline fix "${{ github.event.comment.body }}"
