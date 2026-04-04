@@ -10,8 +10,20 @@
     "scan": "node aidevshield.js scan .",
     "test": "node test.js"
   },
-  "keywords": ["security", "ai", "prompt-injection", "github-actions", "npm", "cli", "cline", "cursor", "copilot", "aidevshield"],
+  "keywords": ["security", "ai", "prompt-injection", "github-actions", "npm", "cli", "cline", "cursor", "copilot", "aidevshield", "supply-chain", "sarif", "devops"],
+  "author": "AuditKit <hello@auditkit.dev> (https://auditkit.dev)",
+  "homepage": "https://auditkit.dev/aidevshield",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aidevshield/aidevshield.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aidevshield/aidevshield/issues"
+  },
   "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
   "dependencies": {
     "js-yaml": "^4.1.0"
   }
